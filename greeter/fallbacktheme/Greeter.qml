@@ -108,6 +108,12 @@ Item {
             Layout.fillWidth: true
         }
 
+        PlasmaComponents3.Label {
+            visible: authenticator.authenticatorTypes & ScreenLocker.Authenticator.Face
+            text: i18nd("kscreenlocker_greet", "(or look at the camera)")
+            Layout.fillWidth: true
+        }
+
         RowLayout {
             Layout.alignment: Qt.AlignHCenter
             spacing: Kirigami.Units.largeSpacing

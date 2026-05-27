@@ -32,7 +32,8 @@ public:
     enum NoninteractiveAuthenticatorType {
         None = 0,
         Fingerprint = 1 << 0,
-        Smartcard = 2 << 0,
+        Smartcard = 1 << 1,
+        Face = 1 << 2,
     };
     Q_DECLARE_FLAGS(NoninteractiveAuthenticatorTypes, NoninteractiveAuthenticatorType)
     Q_FLAG(NoninteractiveAuthenticatorTypes)
